@@ -1,73 +1,13 @@
-[日本語](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-# 限られた経営資源で実現する季節商材ECの売上成長
+# Seasonal EC Growth Toolkit
 
-> 集客拡大に先立つ購買効率の最適化
+Run from the repository root with Python 3.10+ (standard library only). Sample data are fictional. Replace the sample CSVs with your own local files; never upload confidential data. The report uses purchase events per 100 sessions, not unique-session CVR. Compare equal periods and consistent attribution. Opportunities overlap and are not forecasts.
 
-**[三言語対応の事例ページを見る](https://yuchanyuchan1225-hash.github.io/seasonal-ecommerce-growth/)**
+```sh
+python toolkit/diagnose.py toolkit/sample_data/traffic.csv --products toolkit/sample_data/products.csv --output output
+```
 
-## 観測された成果
+[Simulator](simulator.html) · [CSV schema](SCHEMA.md) · [Sample data](sample_data/)
 
-| 指標 | 変化 | 比較対象 |
-| --- | ---: | --- |
-| 購入イベント数／セッション | **+69.3%** | 初期期間と改修後の比較 |
-| セッション当たり売上 | **+99.9%** | 初期期間と改修後の比較 |
-| 年末季節商材日次平均売上 | **3.09×** | 初期期間と最終販促期間の比較 |
-
-## 経営上の課題と改善方針
-
-- 年末の限られた販売期間に競合各社の販促活動が集中し、広告費が高騰しやすい。
-- 広告予算には上限があり、追加投資による集客拡大にも限界がある。
-- 人員・開発リソースが限られており、短期間での大規模なシステム改修は難しい。
-- 販売期間が決まっているため、施策の検討から実施、効果検証までの時間も限られる。
-
-こうした制約の中で、既存のサイト流入を活かした売上拡大に着目。流入経路別・デバイス別の購買行動と商品別の販売実績を分析し、サイト内のCVR改善につながる施策を検討し、実施を推進した。
-
-## 実践事例｜STAR
-
-### S — Situation｜背景
-
-予約販売期間が限られる中、初期の売上改善が課題だった。CMSの標準機能の制約により、商品一覧が縦長になり、購入導線も分かりにくかった。また、サイト内の回遊性にも課題があった。
-
-### T — Task｜課題
-
-売上・ユーザー行動データから成長の阻害要因を独力で特定し、根拠を整理した上で、コンテンツ担当者が実行可能な改善要件に落とし込む。
-
-### A — Action｜施策
-
-GA4と注文データの抽出、Python・SQLによる分析、改善根拠の整理を一貫して単独で実施。対象商材の売上の約65%が5,000～7,999円の価格帯に集中しており、当初選定したキービジュアル（KV）の商品訴求と実際の購買ニーズとの乖離を確認した。購入導線の明確化と商品一覧の折りたたみ表示を改善要件として提示し、コンテンツ担当者による実装を推進。予約締切に合わせた段階的なCRM配信も組み合わせた。
-
-### R — Result｜成果
-
-ページ改修後、商品一覧を起点とするセッションの購入効率とセッション当たり売上が改善。最終販促期間には年末季節商材の日次平均商品売上も伸長した。
-
-**個人の貢献:** 本人：分析・根拠整理・改善要件策定／コンテンツ担当者：ページ改修の実装
-
-## 季節商材の売上改善に向けた着眼点
-
-> **季節商戦では広告CPAが上昇する一方、市場全体で購買意欲の高い消費者が増える時期でもある。季節需要によって十分な流入が確保されている場合、集客数そのものが売上改善の主な課題とは限らない。まず既存流入を活かす余地を検証したい。**
-
-- 売上が計画を下回った場合、まず流入数と購買率の双方を確認し、どこに改善余地があるかを把握する。
-- 特にモバイル端末や自然検索経由の購買実績に着目し、サイト全体や類似ページ、過去の販売実績と比較する。
-- 実際に売れている商品や価格帯を把握し、メインビジュアルや商品掲載順が顧客ニーズと合っているかを確認する。
-- システムや開発体制に制約がある場合は、既存機能で対応できる改善策を検討し、販売期間内に実施できるものを優先する。
-- 改善後の購買率やセッション当たり売上を確認し、広告・CRM・サイト改善へのリソース配分を改めて検討する。
-
-## 実務への示唆
-
-売上が伸び悩む要因は、必ずしも集客不足にあるとは限らない。限られた経営資源の中で売上を伸ばすためには、追加投資を検討するだけでなく、既存流入の活用やサイト内の購買効率、商品訴求など、現状の運営の中に残されている改善余地を改めて検証することも重要である。
-
-## 計測上の留意点
-
-観察データによる比較であり、A/Bテストではない。季節性・流入構成・CRMの影響も含まれる。GA4は商品一覧を起点としたセッション内の購入を集計しており、対象商品の購入に限定されない。企業・ブランド名は非公開。 売上指標は匿名化した対象商品群に限定し、年末季節商材全体を示すものではない。
-
-## 関連事例
-
-[WeChat Receipt Intelligence](https://yuchanyuchan1225-hash.github.io/japan-retail-crm-wechat-ocr/)
-
-[連絡先 / GitHub](https://github.com/yuchanyuchan1225-hash)
-
-
-## Toolkit
-
-[Simulator](https://yuchanyuchan1225-hash.github.io/seasonal-ecommerce-growth/toolkit/simulator.html) · [Toolkit documentation](toolkit/README.ja.md)
+Outputs: 01–08 CSV/Markdown diagnostics and 09 decision reports (EN/JA/ZH).
