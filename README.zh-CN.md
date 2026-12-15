@@ -1,4 +1,4 @@
-[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+[日本語](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)
 
 # 有限资源下的季节性电商销售增长
 
@@ -66,3 +66,8 @@
 [WeChat Receipt Intelligence](https://yuchanyuchan1225-hash.github.io/japan-retail-crm-wechat-ocr/)
 
 [联系方式 / GitHub](https://github.com/yuchanyuchan1225-hash)
+
+
+## Toolkit
+
+[Simulator](https://yuchanyuchan1225-hash.github.io/seasonal-ecommerce-growth/toolkit/simulator.html) · [Toolkit documentation](toolkit/README.zh-CN.md)

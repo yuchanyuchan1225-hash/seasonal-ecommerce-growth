@@ -1,0 +1,9 @@
+period,page,channel,device,sessions,purchase_events,add_to_cart_events,revenue
+before,seasonal,organic,mobile,1000,10,40,70000
+before,seasonal,paid,mobile,800,8,30,56000
+before,seasonal,organic,desktop,200,4,12,28000
+after,seasonal,organic,mobile,1100,22,65,154000
+after,seasonal,paid,mobile,700,10,40,70000
+after,seasonal,organic,desktop,200,5,15,35000
+before,site,organic,mobile,5000,100,250,700000
+after,site,organic,mobile,5000,110,270,770000

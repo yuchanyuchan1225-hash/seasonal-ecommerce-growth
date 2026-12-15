@@ -1,68 +1,73 @@
-[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+[日本語](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)
 
-# Growing Seasonal E-commerce Sales Under Resource Constraints
+# 限られた経営資源で実現する季節商材ECの売上成長
 
-> Optimize conversion before scaling acquisition.
+> 集客拡大に先立つ購買効率の最適化
 
-**[View the full interactive-language case](https://yuchanyuchan1225-hash.github.io/seasonal-ecommerce-growth/)**
+**[三言語対応の事例ページを見る](https://yuchanyuchan1225-hash.github.io/seasonal-ecommerce-growth/)**
 
-## Observed commercial results
+## 観測された成果
 
-| Metric | Observed change | Comparison |
+| 指標 | 変化 | 比較対象 |
 | --- | ---: | --- |
-| Purchase events per session | **+69.3%** | Early vs. post-update phase |
-| Revenue per session | **+99.9%** | Early vs. post-update phase |
-| Daily year-end seasonal sales | **3.09×** | Early vs. final sales phase |
+| 購入イベント数／セッション | **+69.3%** | 初期期間と改修後の比較 |
+| セッション当たり売上 | **+99.9%** | 初期期間と改修後の比較 |
+| 年末季節商材日次平均売上 | **3.09×** | 初期期間と最終販促期間の比較 |
 
-## Business constraints and improvement approach
+## 経営上の課題と改善方針
 
-- Year-end promotions concentrate competition into a short selling window, putting upward pressure on advertising costs.
-- Advertising budgets are capped, limiting the scope for additional acquisition.
-- Limited staffing and development capacity make major system changes difficult within the campaign.
-- Fixed selling deadlines leave little time for planning, execution and measurement.
+- 年末の限られた販売期間に競合各社の販促活動が集中し、広告費が高騰しやすい。
+- 広告予算には上限があり、追加投資による集客拡大にも限界がある。
+- 人員・開発リソースが限られており、短期間での大規模なシステム改修は難しい。
+- 販売期間が決まっているため、施策の検討から実施、効果検証までの時間も限られる。
 
-Under these constraints, the approach focused on generating more sales from existing traffic. Device- and channel-level purchase behavior and product sales were analyzed to identify opportunities to improve on-site conversion and drive implementation.
+こうした制約の中で、既存のサイト流入を活かした売上拡大に着目。流入経路別・デバイス別の購買行動と商品別の販売実績を分析し、サイト内のCVR改善につながる施策を検討し、実施を推進した。
 
-## The case · STAR
+## 実践事例｜STAR
 
-### S — Situation
+### S — Situation｜背景
 
-Early seasonal sales needed improvement within a fixed reservation window. Native CMS limitations resulted in long product lists and unclear purchase navigation. On-site navigation between content and product pages was also weak.
+予約販売期間が限られる中、初期の売上改善が課題だった。CMSの標準機能の制約により、商品一覧が縦長になり、購入導線も分かりにくかった。また、サイト内の回遊性にも課題があった。
 
-### T — Task
+### T — Task｜課題
 
-Independently identify commercial and UX bottlenecks through sales and behavioral data, substantiate the findings, and translate them into actionable requirements for the content team.
+売上・ユーザー行動データから成長の阻害要因を独力で特定し、根拠を整理した上で、コンテンツ担当者が実行可能な改善要件に落とし込む。
 
-### A — Action
+### A — Action｜施策
 
-I independently extracted and analyzed GA4 and order data using Python and SQL, comparing purchase efficiency and sales by price band. Products priced at ¥5,000–7,999 accounted for approximately 65% of target merchandise revenue, revealing a mismatch with the originally selected hero visual. I defined the key page improvements, including clearer purchase navigation and a collapsible product list, and coordinated implementation by the content owner. Deadline-based CRM reminders complemented the page improvements.
+GA4と注文データの抽出、Python・SQLによる分析、改善根拠の整理を一貫して単独で実施。対象商材の売上の約65%が5,000～7,999円の価格帯に集中しており、当初選定したキービジュアル（KV）の商品訴求と実際の購買ニーズとの乖離を確認した。購入導線の明確化と商品一覧の折りたたみ表示を改善要件として提示し、コンテンツ担当者による実装を推進。予約締切に合わせた段階的なCRM配信も組み合わせた。
 
-### R — Result
+### R — Result｜成果
 
-Following the page update, product-list landing sessions showed higher purchase efficiency and revenue per session. Daily year-end seasonal merchandise sales rose further during the final promotional period.
+ページ改修後、商品一覧を起点とするセッションの購入効率とセッション当たり売上が改善。最終販促期間には年末季節商材の日次平均商品売上も伸長した。
 
-**Personal contribution:** My contribution: independent diagnosis, evidence and requirements; content owner: page implementation.
+**個人の貢献:** 本人：分析・根拠整理・改善要件策定／コンテンツ担当者：ページ改修の実装
 
-## What to examine when seasonal sales fall short
+## 季節商材の売上改善に向けた着眼点
 
-> **During seasonal campaigns, rising advertising CPA can coincide with a larger pool of consumers actively shopping. Where seasonal demand already generates sufficient traffic, acquisition volume is often not the primary lever for improvement; first verify the potential of existing traffic.**
+> **季節商戦では広告CPAが上昇する一方、市場全体で購買意欲の高い消費者が増える時期でもある。季節需要によって十分な流入が確保されている場合、集客数そのものが売上改善の主な課題とは限らない。まず既存流入を活かす余地を検証したい。**
 
-- When sales fall short, examine both traffic volume and purchase rates to identify room for improvement.
-- Pay particular attention to mobile and organic search performance, comparing comparable pages, site averages and historical sales periods.
-- Review actual best-selling products and price bands against hero imagery and product placement.
-- Where systems or development capacity are constrained, prioritize changes feasible with existing capabilities before the selling deadline.
-- Review purchase rates and revenue per session after changes, then reconsider resource allocation across advertising, CRM and site improvements.
+- 売上が計画を下回った場合、まず流入数と購買率の双方を確認し、どこに改善余地があるかを把握する。
+- 特にモバイル端末や自然検索経由の購買実績に着目し、サイト全体や類似ページ、過去の販売実績と比較する。
+- 実際に売れている商品や価格帯を把握し、メインビジュアルや商品掲載順が顧客ニーズと合っているかを確認する。
+- システムや開発体制に制約がある場合は、既存機能で対応できる改善策を検討し、販売期間内に実施できるものを優先する。
+- 改善後の購買率やセッション当たり売上を確認し、広告・CRM・サイト改善へのリソース配分を改めて検討する。
 
-## Practical takeaways
+## 実務への示唆
 
-Slow sales do not necessarily indicate insufficient acquisition. When resources are limited, examine opportunities within existing operations—including traffic utilization, on-site conversion and merchandising—alongside additional investment.
+売上が伸び悩む要因は、必ずしも集客不足にあるとは限らない。限られた経営資源の中で売上を伸ばすためには、追加投資を検討するだけでなく、既存流入の活用やサイト内の購買効率、商品訴求など、現状の運営の中に残されている改善余地を改めて検証することも重要である。
 
-## Measurement notes
+## 計測上の留意点
 
-Observational comparison, not an A/B test. Seasonality, traffic mix and CRM may also contribute. GA4 metrics include purchases within sessions beginning on the product-list page, not necessarily purchases of listed products. Company and brand identities are omitted. Sales metrics refer to the anonymized target product category, not all year-end seasonal products.
+観察データによる比較であり、A/Bテストではない。季節性・流入構成・CRMの影響も含まれる。GA4は商品一覧を起点としたセッション内の購入を集計しており、対象商品の購入に限定されない。企業・ブランド名は非公開。 売上指標は匿名化した対象商品群に限定し、年末季節商材全体を示すものではない。
 
-## Related work
+## 関連事例
 
 [WeChat Receipt Intelligence](https://yuchanyuchan1225-hash.github.io/japan-retail-crm-wechat-ocr/)
 
-[Contact / GitHub](https://github.com/yuchanyuchan1225-hash)
+[連絡先 / GitHub](https://github.com/yuchanyuchan1225-hash)
+
+
+## Toolkit
+
+[Simulator](https://yuchanyuchan1225-hash.github.io/seasonal-ecommerce-growth/toolkit/simulator.html) · [Toolkit documentation](toolkit/README.ja.md)

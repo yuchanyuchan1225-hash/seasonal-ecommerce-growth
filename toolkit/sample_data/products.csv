@@ -1,0 +1,9 @@
+period,sku,unit_price,quantity,revenue
+before,DEMO-A,4500,8,36000
+before,DEMO-B,6500,15,97500
+before,DEMO-C,9500,3,28500
+before,DEMO-D,12000,2,24000
+after,DEMO-A,4500,10,45000
+after,DEMO-B,6500,30,195000
+after,DEMO-C,9500,4,38000
+after,DEMO-D,12000,2,24000

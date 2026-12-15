@@ -1,4 +1,4 @@
-[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+[日本語](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)
 
 # 限られた経営資源で実現する季節商材ECの売上成長
 
@@ -66,3 +66,8 @@ GA4と注文データの抽出、Python・SQLによる分析、改善根拠の�
 [WeChat Receipt Intelligence](https://yuchanyuchan1225-hash.github.io/japan-retail-crm-wechat-ocr/)
 
 [連絡先 / GitHub](https://github.com/yuchanyuchan1225-hash)
+
+
+## Toolkit
+
+[Simulator](https://yuchanyuchan1225-hash.github.io/seasonal-ecommerce-growth/toolkit/simulator.html) · [Toolkit documentation](toolkit/README.ja.md)
